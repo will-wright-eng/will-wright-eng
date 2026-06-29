@@ -1,3 +1,7 @@
+![exponential.png](https://github.com/will-wright-eng/will-wright-eng/blob/main/exponential.png?raw=true)
+
+ref: [Are you going exponential?](https://areyougoingexponential.rhys.dev/)
+
 ## 🤷‍♂️
 
 ![compare.png](https://github.com/will-wright-eng/will-wright-eng/blob/main/compare.png?raw=true)
