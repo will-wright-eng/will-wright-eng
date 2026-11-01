@@ -25,12 +25,8 @@ Install any of the CLIs with `brew tap will-wright-eng/tap && brew install <name
 
 ## Am I going exponential?
 
-![exponential.png](https://github.com/will-wright-eng/will-wright-eng/blob/main/exponential.png?raw=true)
+I built **[Going exponential](https://exp.cyberepistemics.com/)** to find out. It charts GitHub contributions month by month, fits a curve to the last twelve complete months, and says whether the last six are trending up. Check any username at [exp.cyberepistemics.com](https://exp.cyberepistemics.com/).
 
-ref: [Are you going exponential?](https://areyougoingexponential.rhys.dev/)
+[![will-wright-eng on Going exponential](https://github.com/will-wright-eng/will-wright-eng/blob/main/going-exponential-will-wright-eng.png?raw=true)](https://exp.cyberepistemics.com/will-wright-eng)
 
-## 🤷‍♂️
-
-![compare.png](https://github.com/will-wright-eng/will-wright-eng/blob/main/compare.png?raw=true)
-
-ref: [RhysSullivan/shiptalkers](https://github.com/RhysSullivan/shiptalkers)
+Inspired by [Are you going exponential?](https://areyougoingexponential.rhys.dev/)
