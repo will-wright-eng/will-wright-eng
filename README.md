@@ -14,7 +14,7 @@ Inspired by [Are you going exponential?](https://areyougoingexponential.rhys.dev
 
 [AgentStack](https://github.com/agentstack-ai/AgentStack) · [prek](https://github.com/j178/prek) · [shell_gpt](https://github.com/TheR1D/shell_gpt)
 
-## Projects I maintain
+## Public projects I maintain
 
 | Project | What it does |
 | --- | --- |
